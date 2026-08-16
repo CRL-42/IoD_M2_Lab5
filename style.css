@@ -1,0 +1,87 @@
+body {
+    padding: 0px;
+    margin: 5px;
+}
+header {
+    display: flex;
+    padding: 10px;
+    margin: 0px;
+    height: 10rem;
+    justify-content: space-between;
+    background: linear-gradient(to right, navy 20rem, slategrey 80%);
+    text-align: end;
+}
+#profilePic {
+    width: auto;
+    height: 10rem;
+    border: 1px solid, darkorange;
+    border-radius: 0% 40% 40% 40%;
+}
+
+.container {
+    display: flex
+}
+section {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 0px;
+    background: linear-gradient(to bottom, navy, slategrey);
+    color: whitesmoke;
+    width: 20rem;
+}
+section .horrizontalRule {
+    border-bottom: double;
+    border-color: whitesmoke
+}
+.skills, .personalInfo {
+    table-layout: auto;
+    width: 100%;
+}
+.cell1 {
+    text-align: start;
+}
+.cell2 {
+    text-align: end;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 100vw;
+}
+article .horrizontalRuleMain {
+    border-bottom: double;
+    border-color: rgba(112, 128, 144, 0.3);
+    border-bottom-width: 5px;
+}
+article .horrizontalRuleSub {
+    border-bottom: solid;
+    border-color: rgba(112, 128, 144, 0.3);
+    border-bottom-width: 1px;
+}
+.experience {
+    display: grid;
+    grid-template-columns: 15rem auto;
+    grid-template-rows: auto;
+}
+
+.education {
+    display: grid;
+    grid-template-columns: 15rem auto;
+    grid-template-rows: auto;
+}
+
+h2 {
+    padding-top: 10px;
+    margin: 0px;
+}
+a {
+    color: white;
+    text-decoration-line: none;
+}
+
+footer {
+    font-size: small
+}
