@@ -1,3 +1,15 @@
+@font-face {
+    font-family: 'DejaVuSerif';
+    src: url('assets/Font/DejaVuSerif/DejaVuSerif.ttf') format('truetype');
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'DejaVuSerif', serif;
+}
+
 body {
     padding: 0px;
     margin: 5px;
@@ -6,8 +18,9 @@ header {
     display: flex;
     padding: 10px;
     margin: 0px;
-    height: 10rem;
+    height: auto;
     justify-content: space-between;
+    color: whitesmoke;
     background: linear-gradient(to right, navy 20rem, slategrey 80%);
     text-align: end;
 }
@@ -60,17 +73,22 @@ article .horrizontalRuleSub {
     border-bottom: solid;
     border-color: rgba(112, 128, 144, 0.3);
     border-bottom-width: 1px;
+    padding-bottom: 1rem;
 }
 .experience {
     display: grid;
-    grid-template-columns: 15rem auto;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 20rem));
+    gap: 1rem;
     grid-template-rows: auto;
+    margin: 1rem;
 }
 
 .education {
     display: grid;
-    grid-template-columns: 15rem auto;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 20rem));
+    gap: 1rem;
     grid-template-rows: auto;
+    margin: 1rem;
 }
 
 h2 {
@@ -81,7 +99,29 @@ a {
     color: white;
     text-decoration-line: none;
 }
+li {
+    margin-left: 1em;
+}
 
 footer {
-    font-size: small
+    font-size: small;
 }
+
+@media screen and (max-width: 960px) {
+    header {
+        background: slategrey;
+        width: auto;
+    }
+    .container {
+    flex-direction: column;
+    }
+    section {
+        background: navy;
+        display: flex;
+        width: auto;
+    }
+    article {
+        box-sizing: border-box;
+        width: auto;
+    }
+    }
